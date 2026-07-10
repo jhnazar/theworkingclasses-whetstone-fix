@@ -1,0 +1,8 @@
+[
+  {
+    "file": "theworkingclasses:itemtypes/tool/whetstone.json",
+    "op": "replace",
+    "path": "/class",
+    "value": "Item"
+  }
+]

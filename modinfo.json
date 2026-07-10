@@ -1,0 +1,14 @@
+{
+  "type": "content",
+  "name": "The Working Classes Whetstone Fix",
+  "modID": "twcwhetstonefix",
+  "version": "1.0.0",
+  "description": "Fixes theworkingclasses whetstone being registered as ItemIngot, which crashes anvil interaction help.",
+  "authors": [
+    "OpenAI Codex"
+  ],
+  "dependencies": {
+    "game": "1.22.3",
+    "theworkingclasses": "1.0.5"
+  }
+}
